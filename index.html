@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PeptBalance - Tu fuente confiable de péptidos de calidad premium. Retatrutide disponible en presentaciones de 10mg y 20mg.">
+    <title>PeptBalance - Péptidos de Calidad Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navegación -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="PeptBalance Logo" id="logo-img">
+                <span class="brand-name">PeptBalance</span>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#quienes-somos" class="nav-link">Quiénes somos</a></li>
+                <li><a href="#productos" class="nav-link">Productos / Servicios</a></li>
+                <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+                <li><a href="#faq" class="nav-link">Preguntas frecuentes</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Hero / Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Péptidos de Calidad Premium</h1>
+            <p class="hero-subtitle">Tu aliado en el camino hacia un estilo de vida más saludable</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn btn-primary">Ver Productos</a>
+                <a href="#contacto" class="btn btn-secondary">Contactar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiénes Somos -->
+    <section id="quienes-somos" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">Quiénes Somos</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Somos una empresa comprometida con el bienestar integral y la salud de las personas, especializada en la comercialización de productos orientados al control y manejo del peso corporal.</p>
+                    <p>Nuestro enfoque se basa en ofrecer soluciones responsables, innovadoras y alineadas con estándares de calidad, con el objetivo de apoyar estilos de vida más saludables.</p>
+                    <p>Trabajamos con un alto sentido ético y profesional, priorizando la seguridad, la información clara y el acompañamiento adecuado para quienes buscan mejorar su calidad de vida a través de un manejo consciente del peso.</p>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <h4>Bienestar Integral</h4>
+                            <p>Comprometidos con tu salud y calidad de vida</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Soluciones Responsables</h4>
+                            <p>Productos innovadores con altos estándares de calidad</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-hands-helping"></i>
+                            <h4>Acompañamiento Profesional</h4>
+                            <p>Información clara y soporte en tu proceso</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos / Servicios -->
+    <section id="productos" class="section products-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <p class="section-subtitle">Péptidos de investigación de la más alta calidad</p>
+            
+            <div class="products-grid">
+                <!-- Retatrutide 10mg -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/retatrutide-10mg.png" alt="Retatrutide 10mg" class="vial-image">
+                    </div>
+                    <div class="product-header">
+                        <h3>Retatrutide 10mg</h3>
+                        <span class="product-badge">Disponible</span>
+                    </div>
+                    <div class="product-body">
+                        <p class="product-description">Péptido triple agonista de última generación que actúa sobre los receptores GIP, GLP-1 y glucagón.</p>
+                        <ul class="product-benefits">
+                            <li><i class="fas fa-check"></i> Apoyo en la gestión del peso</li>
+                            <li><i class="fas fa-check"></i> Mejora del metabolismo</li>
+                            <li><i class="fas fa-check"></i> Regulación del apetito</li>
+                            <li><i class="fas fa-check"></i> Optimización energética</li>
+                        </ul>
+                        <div class="product-specs">
+                            <span><strong>Presentación:</strong> Vial de 10mg</span>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">₡100,000</span>
+                        <button class="btn btn-product" onclick="contactProduct('Retatrutide 10mg')">Consultar</button>
+                    </div>
+                </div>
+
+                <!-- Retatrutide 20mg -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/retatrutide-20mg.png" alt="Retatrutide 20mg" class="vial-image">
+                    </div>
+                    <div class="product-header">
+                        <h3>Retatrutide 20mg</h3>
+                        <span class="product-badge popular">Popular</span>
+                    </div>
+                    <div class="product-body">
+                        <p class="product-description">Péptido triple agonista de última generación que actúa sobre los receptores GIP, GLP-1 y glucagón.</p>
+                        <ul class="product-benefits">
+                            <li><i class="fas fa-check"></i> Apoyo en la gestión del peso</li>
+                            <li><i class="fas fa-check"></i> Mejora del metabolismo</li>
+                            <li><i class="fas fa-check"></i> Regulación del apetito</li>
+                            <li><i class="fas fa-check"></i> Optimización energética</li>
+                        </ul>
+                        <div class="product-specs">
+                            <span><strong>Presentación:</strong> Vial de 20mg</span>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">₡130,000</span>
+                        <button class="btn btn-product" onclick="contactProduct('Retatrutide 20mg')">Consultar</button>
+                    </div>
+                </div>
+
+                <!-- TB-500 5mg -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/tb500-5mg.png" alt="TB-500 5mg" class="vial-image">
+                    </div>
+                    <div class="product-header">
+                        <h3>TB-500 5mg</h3>
+                        <span class="product-badge">Disponible</span>
+                    </div>
+                    <div class="product-body">
+                        <p class="product-description">Péptido sintético relacionado con la timosina Beta-4, conocido por sus propiedades regenerativas.</p>
+                        <ul class="product-benefits">
+                            <li><i class="fas fa-check"></i> Recuperación muscular</li>
+                            <li><i class="fas fa-check"></i> Reparación de tejidos</li>
+                            <li><i class="fas fa-check"></i> Reduce inflamación</li>
+                            <li><i class="fas fa-check"></i> Mejora la flexibilidad</li>
+                        </ul>
+                        <div class="product-specs">
+                            <span><strong>Presentación:</strong> Vial de 5mg</span>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">Consultar</span>
+                        <button class="btn btn-product" onclick="contactProduct('TB-500 5mg')">Consultar</button>
+                    </div>
+                </div>
+
+                <!-- BPC-157 5mg -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/bpc157-5mg.png" alt="BPC-157 5mg" class="vial-image">
+                    </div>
+                    <div class="product-header">
+                        <h3>BPC-157 5mg</h3>
+                        <span class="product-badge">Disponible</span>
+                    </div>
+                    <div class="product-body">
+                        <p class="product-description">Péptido derivado de proteína gástrica con potentes propiedades de recuperación y protección tisular.</p>
+                        <ul class="product-benefits">
+                            <li><i class="fas fa-check"></i> Acelera la recuperación</li>
+                            <li><i class="fas fa-check"></i> Protección gastrointestinal</li>
+                            <li><i class="fas fa-check"></i> Apoyo en tendones</li>
+                            <li><i class="fas fa-check"></i> Propiedades antiinflamatorias</li>
+                        </ul>
+                        <div class="product-specs">
+                            <span><strong>Presentación:</strong> Vial de 5mg</span>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">Consultar</span>
+                        <button class="btn btn-product" onclick="contactProduct('BPC-157 5mg')">Consultar</button>
+                    </div>
+                </div>
+
+                <!-- GHK-Cu 50mg -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/ghk-cu-50mg.png" alt="GHK-Cu 50mg" class="vial-image">
+                    </div>
+                    <div class="product-header">
+                        <h3>GHK-Cu 50mg</h3>
+                        <span class="product-badge">Disponible</span>
+                    </div>
+                    <div class="product-body">
+                        <p class="product-description">Péptido de cobre con propiedades regenerativas y antienvejecimiento ampliamente estudiadas.</p>
+                        <ul class="product-benefits">
+                            <li><i class="fas fa-check"></i> Estimula el colágeno</li>
+                            <li><i class="fas fa-check"></i> Propiedades antioxidantes</li>
+                            <li><i class="fas fa-check"></i> Mejora la piel</li>
+                            <li><i class="fas fa-check"></i> Recuperación tisular</li>
+                        </ul>
+                        <div class="product-specs">
+                            <span><strong>Presentación:</strong> Vial de 50mg</span>
+                        </div>
+                    </div>
+                    <div class="product-footer">
+                        <span class="product-price">Consultar</span>
+                        <button class="btn btn-product" onclick="contactProduct('GHK-Cu 50mg')">Consultar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Métodos de Pago -->
+            <div class="payment-section">
+                <h3 class="payment-title">Métodos de Pago Aceptados</h3>
+                <div class="payment-methods">
+                    <div class="payment-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>SINPE Móvil</span>
+                    </div>
+                    <div class="payment-item">
+                        <i class="fas fa-university"></i>
+                        <span>Transferencia Bancaria</span>
+                    </div>
+                    <div class="payment-item">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Efectivo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona -->
+    <section id="como-funciona" class="section how-it-works-section">
+        <div class="container">
+            <h2 class="section-title">Cómo Funciona</h2>
+            <p class="section-subtitle">Proceso simple y seguro para obtener tus productos</p>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-search step-icon"></i>
+                    <h3>Selecciona tu Producto</h3>
+                    <p>Explora nuestro catálogo y elige el péptido que mejor se adapte a tus necesidades.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-comments step-icon"></i>
+                    <h3>Contacta con Nosotros</h3>
+                    <p>Ponte en contacto a través de WhatsApp, email o teléfono para consultar disponibilidad y precios.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-shopping-cart step-icon"></i>
+                    <h3>Realiza tu Pedido</h3>
+                    <p>Confirma tu pedido y realiza el pago de forma segura con el método que prefieras.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-truck step-icon"></i>
+                    <h3>Recibe tu Producto</h3>
+                    <p>Tu pedido será enviado con total discreción. Entrega en la GAM: 24-48 horas. Fuera de la GAM: 48-72 horas. Todos los envíos incluyen transporte refrigerado.</p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Qué es la Retatrutide?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>La Retatrutide es un péptido triple agonista de última generación que actúa simultáneamente sobre los receptores GIP, GLP-1 y glucagón. Este innovador compuesto ha demostrado efectos significativos en la regulación metabólica y el control del peso corporal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Cómo se conservan los péptidos?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Los péptidos liofilizados (en polvo) deben conservarse en el congelador a -20°C o inferior. Una vez reconstituidos con agua bacteriostática, deben mantenerse refrigerados entre 2-8°C y utilizarse dentro del plazo indicado en el certificado.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Para qué se utiliza la Retatrutide?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>La Retatrutide se utiliza principalmente como apoyo en la gestión del peso corporal y mejora del metabolismo. Ayuda a regular el apetito, optimiza la energía y favorece un mejor control metabólico. Es importante destacar que siempre debe ser utilizada bajo supervisión de un profesional de la salud.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿La Retatrutide reemplaza una dieta o un estilo de vida saludable?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No, la Retatrutide no reemplaza una dieta equilibrada ni un estilo de vida saludable. Es una herramienta complementaria que funciona mejor cuando se combina con una alimentación adecuada, ejercicio regular y hábitos saludables. Los mejores resultados se obtienen con un enfoque integral de salud.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>¿Cuánto tarda el envío?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Los envíos dentro de la Gran Área Metropolitana (GAM) se entregan en un plazo estimado de 24 a 48 horas. Para envíos fuera de la GAM, el tiempo de entrega estimado es de 48 a 72 horas. Todos los envíos de péptidos se realizan con transporte refrigerado.</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">Estamos aquí para ayudarte</p>
+            
+            <div class="contact-grid">
+                <div class="contact-methods">
+                    <div class="contact-item">
+                        <div class="contact-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>WhatsApp</h4>
+                            <p>Respuesta inmediata</p>
+                            <a href="https://wa.me/50687213467" target="_blank" class="contact-link">+506 8721 3467</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon email">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>Email</h4>
+                            <p>Respuesta en 24h</p>
+                            <a href="mailto:peptbalancepeptidos@gmail.com" class="contact-link">peptbalancepeptidos@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon phone">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>Teléfono</h4>
+                            <p>Lun - Vie 9:00 - 18:00</p>
+                            <a href="tel:+50687213467" class="contact-link">+506 8721 3467</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-info">
+                            <h4>Instagram</h4>
+                            <p>Síguenos</p>
+                            <a href="https://www.instagram.com/peptbalance" target="_blank" class="contact-link">@peptbalance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>PeptBalance</h4>
+                    <p>Tu fuente confiable de péptidos de investigación de calidad premium.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/peptbalance" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/50687213467" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:peptbalancepeptidos@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#quienes-somos">Quiénes somos</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#como-funciona">Cómo funciona</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Información</h4>
+                    <ul class="footer-links">
+                        <li><a href="#faq">Preguntas frecuentes</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="aviso-legal.html">Aviso Legal</a></li>
+                        <li><a href="politicas.html">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +506 8721 3467</li>
+                        <li><i class="fas fa-envelope"></i> peptbalancepeptidos@gmail.com</li>
+                        <li><i class="fab fa-whatsapp"></i> +506 8721 3467</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 PeptBalance. Todos los derechos reservados.</p>
+                <p class="disclaimer">Consulta con un profesional de la salud antes de usar cualquier producto.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/50687213467" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
